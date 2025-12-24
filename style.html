@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Placement Eligibility Checker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Container -->
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h1>Placement Eligibility Checker</h1>
+      <p>Check your eligibility based on company criteria</p>
+    </div>
+
+    <!-- Form Card -->
+    <div class="card">
+
+      <div class="form-group">
+        <label>Company</label>
+        <select id="company">
+          <option value="">Select Company</option>
+          <option value="TCS">TCS</option>
+          <option value="Infosys">Infosys</option>
+          <option value="Amazon">Amazon</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>CGPA</label>
+        <input type="number" id="cgpa" step="0.1" placeholder="Enter CGPA">
+      </div>
+
+      <div class="form-group">
+        <label>Current Arrears</label>
+        <input type="number" id="arrears" placeholder="Enter arrears">
+      </div>
+
+      <div class="form-group">
+        <label>Branch</label>
+        <select id="branch">
+          <option value="">Select Branch</option>
+          <option value="CSE">CSE</option>
+          <option value="IT">IT</option>
+          <option value="AI">AI</option>
+          <option value="ECE">ECE</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Passing Year</label>
+        <select id="year">
+          <option value="">Select Year</option>
+          <option value="2025">2025</option>
+          <option value="2026">2026</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Internship Completed</label>
+        <select id="internship">
+          <option value="">Select</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+      </div>
+
+      <button class="check-btn" onclick="checkEligibility()">Check Eligibility</button>
+
+      <div id="result"></div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <p>© 2025 Placement Portal | Mini Project</p>
+    </div>
+
+  </div>
+
+  <!-- Script (you already have logic; plug it here) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
